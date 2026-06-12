@@ -1,0 +1,5 @@
+{"$$indexCreated":{"fieldName":"userId","unique":false,"sparse":false}}
+{"$$indexCreated":{"fieldName":"userId"}}
+{"userId":"9PrhXc5Zf0F2XEYK","title":"project","description":"","priority":"Medium","status":"Pending","dueDate":"2026-06-12T00:00:00.000Z","createdAt":"2026-06-12T06:25:22.491Z","updatedAt":"2026-06-12T06:25:22.491Z","_id":"1VLGDF4ZpdZp9D4a"}
+{"userId":"9PrhXc5Zf0F2XEYK","title":"project","description":"","priority":"Medium","status":"Pending","dueDate":"2026-06-13T00:00:00.000Z","createdAt":"2026-06-12T06:25:22.491Z","updatedAt":"2026-06-12T06:25:38.773Z","_id":"1VLGDF4ZpdZp9D4a"}
+{"userId":"9PrhXc5Zf0F2XEYK","title":"project","description":"","priority":"Medium","status":"Completed","dueDate":"2026-06-13T00:00:00.000Z","createdAt":"2026-06-12T06:25:22.491Z","updatedAt":"2026-06-12T06:33:45.079Z","_id":"1VLGDF4ZpdZp9D4a"}

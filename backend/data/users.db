@@ -1,0 +1,3 @@
+{"$$indexCreated":{"fieldName":"email","unique":true,"sparse":false}}
+{"$$indexCreated":{"fieldName":"email","unique":true}}
+{"name":"Kaviyarasi","email":"kaviyarasi794@gmail.com","password":"$2a$10$8C1C4nI7rTcUVcQ9IVfUnO9pfKyD4lUTr6P2Q395BFqcJ6HzH5xEy","createdAt":"2026-06-12T06:22:50.983Z","_id":"9PrhXc5Zf0F2XEYK"}
